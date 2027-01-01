@@ -25,9 +25,9 @@
     "health": "pnpm --filter @frankx-ai/alos-core build && node scripts/alos-health.mjs"
   },
   "devDependencies": {
-    "typescript": "5.6.2",
-    "vitest": "4.1.11",
-    "vite": "6.4.3",
-    "@types/node": "24.0.0"
+    "typescript": "5.9.3",
+    "vitest": "4.1.12",
+    "vite": "6.4.6",
+    "@types/node": "24.19.5"
   }
 }
